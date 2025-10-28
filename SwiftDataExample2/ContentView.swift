@@ -27,6 +27,7 @@ struct ContentView: View {
             .toolbar {
                 ToolbarItem(placement: .navigationBarTrailing) {
                     EditButton()
+                        .bold()
                 }
                 ToolbarItem {
                     Button(action: addItem) {
@@ -54,6 +55,9 @@ struct ContentView: View {
         }
     }
 }
+
+
+
 
 #Preview {
     ContentView()
